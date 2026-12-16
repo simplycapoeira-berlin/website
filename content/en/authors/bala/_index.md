@@ -58,6 +58,9 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
+# Cord (corda) colors, outer to inner stripe; shown on the team block.
+corda: ["#C62828"]
+
 user_groups:
   - Supervision 
 ---

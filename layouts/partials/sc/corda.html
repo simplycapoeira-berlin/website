@@ -1,0 +1,28 @@
+{{/* Capoeira cord (corda) as a rope ring around a trainer's avatar, knot and two tassels at the lower right.
+     Call: partial "sc/corda.html" .Params.corda
+     .: 1–2 CSS colors from the author front matter `corda`. Decorative: the title text already names the rank. */}}
+{{ $c1 := index . 0 }}
+{{ $c2 := $c1 }}{{ if gt (len .) 1 }}{{ $c2 = index . 1 }}{{ end }}
+
+{{/* One rope stroke: base color, second color in long stripes, dark twist marks on top. */}}
+{{ define "partials/sc/corda-rope.html" }}
+  <path d="{{ .d }}" stroke="{{ .c1 }}" stroke-width="{{ .w }}" />
+  {{ if ne .c1 .c2 }}<path d="{{ .d }}" stroke="{{ .c2 }}" stroke-width="{{ .w }}" stroke-dasharray="6 6" />{{ end }}
+  <path d="{{ .d }}" stroke="#000" stroke-opacity=".28" stroke-width="{{ .w }}" stroke-dasharray="1.4 2.2" />
+{{ end }}
+
+{{/* A tassel (the fringed end) hanging from x,y. */}}
+{{ define "partials/sc/corda-tassel.html" }}
+  <g transform="translate({{ .x }} {{ .y }})">
+    <rect x="-2.6" y="0" width="5.2" height="3" rx="1" fill="{{ .c }}" />
+    <path d="M-2.4 3 L-3.6 11 M-1.2 3 L-1.6 11.5 M0 3 L0 12 M1.2 3 L1.6 11.5 M2.4 3 L3.6 11" stroke="{{ .c }}" stroke-width="1.1" stroke-linecap="round" />
+  </g>
+{{ end }}
+
+<svg class="sc-corda" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+  {{ partial "sc/corda-rope.html" (dict "d" "M50 5 a45 45 0 1 1 -0.01 0" "c1" $c1 "c2" $c2 "w" 6) }}
+  {{ partial "sc/corda-rope.html" (dict "d" "M82 82 q2 8 5 16 M82 82 q-3 9 -3 18" "c1" $c1 "c2" $c2 "w" 4) }}
+  <circle cx="82" cy="82" r="5" fill="{{ $c1 }}" /><circle cx="82" cy="82" r="5" fill="#000" fill-opacity=".2" />
+  {{ partial "sc/corda-tassel.html" (dict "x" 87 "y" 97 "c" $c2) }}
+  {{ partial "sc/corda-tassel.html" (dict "x" 79 "y" 99 "c" $c1) }}
+</svg>

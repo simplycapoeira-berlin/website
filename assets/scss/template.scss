@@ -718,6 +718,35 @@ h1, h2, h3, h4 {
   margin-bottom: 0.5rem;
 }
 
+// Corda (partials/sc/corda.html): the trainer's cord, as a rope ring around the photo
+.sc-person__pic {
+  position: relative;
+  display: inline-block;
+}
+
+.sc-person--corda {
+  .sc-person__pic {
+    margin-bottom: 0.5rem;
+  }
+
+  .sc-person__avatar {
+    border: 0;
+    margin: 8px;
+  }
+}
+
+.sc-corda {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+
+  path {
+    fill: none; // the theme fills every svg path
+  }
+}
+
 // "More about capoeira in Berlin" (markdown block, id about-capoeira)
 .sc-more {
   max-width: 820px;

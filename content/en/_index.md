@@ -138,6 +138,7 @@ sections:
         - Supervision
       link_text: Meet the team →
     design:
+      corda: ring
       css_class: sc-section--grey
 
   - block: sc_faq
