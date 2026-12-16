@@ -1,9 +1,9 @@
 ---
 # Display name
-title: Monitor Touro 
+title: Instructor Touro 
 
 # Full Name (for SEO)
-first_name: Monitor 
+first_name: Instructor 
 last_name: Touro 
 
 # Is this the primary user of the site?
