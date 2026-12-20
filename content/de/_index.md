@@ -3,6 +3,14 @@
 title:
 date: 2022-10-24
 type: landing
+# Site-wide banner (remove both `announcement` blocks once the door/phone situation is sorted)
+announcement:
+  id: door-closed-2026-12
+  text: 'Die **Außentür** an unseren Trainingsorten **kann geschlossen sein**. Wartet dann bitte, bis jemand euch hereinlässt, oder schreibt uns auf [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). Eine Telefonnummer haben wir noch nicht.'
+cascade:
+  announcement:
+    id: door-closed-2026-12
+    text: 'Die **Außentür** an unseren Trainingsorten **kann geschlossen sein**. Wartet dann bitte, bis jemand euch hereinlässt, oder schreibt uns auf [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). Eine Telefonnummer haben wir noch nicht.'
 summary: 'Capoeira Berlin: afro-brasilianische Bewegung, Akrobatik, Musik und Kampfkunst für Anfänger, Erwachsene und Kinder in Schöneberg, Kreuzberg und Mitte. Der erste Monat Training (Probetraining) ist kostenlos.'
 seo:
   title: 'Capoeira Berlin – Bewegung, Akrobatik & Musik für Erwachsene & Kinder | Simplesmente Capoeira e.V.'
