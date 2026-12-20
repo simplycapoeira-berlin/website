@@ -7,11 +7,11 @@ type: landing
 # Site-wide banner (remove both `announcement` blocks once the door/phone situation is sorted)
 announcement:
   id: door-closed-2026-12
-  text: 'Please keep the **outside door** at our training places **closed**. Wait for someone to let you in, or message us on [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). We don''t have a phone number yet.'
+  text: 'The **outside door** at our training places **may be closed**. If so, please wait for someone to let you in, or message us on [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). We don''t have a phone number yet.'
 cascade:
   announcement:
     id: door-closed-2026-12
-    text: 'Please keep the **outside door** at our training places **closed**. Wait for someone to let you in, or message us on [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). We don''t have a phone number yet.'
+    text: 'The **outside door** at our training places **may be closed**. If so, please wait for someone to let you in, or message us on [Instagram](https://www.instagram.com/simplesmente_capoeira_berlin/). We don''t have a phone number yet.'
 summary: 'Capoeira Berlin: Afro-Brazilian movement, acrobatics, music and martial-arts training for beginners, adults and kids in Schöneberg, Kreuzberg and Mitte. Your first month (Probetraining) is free.'
 seo:
   title: 'Capoeira Berlin – Movement, Acrobatics & Music for Adults & Kids | Simplesmente Capoeira e.V.'
