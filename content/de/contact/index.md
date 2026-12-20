@@ -23,6 +23,10 @@ sections:
           icon_pack: fab
           name: Instagram – @simplesmente_capoeira_berlin
           link: 'https://www.instagram.com/simplesmente_capoeira_berlin/'
+        - icon: tiktok
+          icon_pack: fab
+          name: TikTok – @simplesmentecapoeira.bln
+          link: 'https://www.tiktok.com/@simplesmentecapoeira.bln'
         - icon: youtube
           icon_pack: fab
           name: YouTube – Simplesmente Capoeira Berlin
